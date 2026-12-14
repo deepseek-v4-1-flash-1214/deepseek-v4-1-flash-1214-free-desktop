@@ -1,0 +1,8 @@
+{
+  "model": "deepseek-flash",
+  "checkpoint": "DeepSeek-V4.1-Flash-1214",
+  "context_window": 1000000,
+  "parallel_tool_calling": true,
+  "max_concurrent_tools": 8,
+  "ollama_host": "http://127.0.0.1:11434"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "deepseek-v4-1-flash-1214-desktop",
+  "version": "4.1.1214",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "verify:1214": "node --experimental-strip-types src/parallel_tools.ts"
+  }
+}
